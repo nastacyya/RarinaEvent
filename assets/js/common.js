@@ -55,7 +55,7 @@ export async function loadHeader() {
 }
 
 function hideSidebar(){
-    const header = document.getElementById("header");
+    const header = document.getElementById("header_div");
     const sidebar = document.querySelector(".sidebar");
     const nav = document.querySelector(".navigation");
     const lang = document.querySelector(".languages");

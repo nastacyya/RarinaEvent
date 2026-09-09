@@ -82,12 +82,16 @@ header {
         @include flex-row();
         align-items: center;
         justify-content: space-between; 
+        padding: 0 40px;
+        @include respond(lg) {
+            padding-left: 20px; 
+            padding-right: 0px; 
+        } 
     }
 
     img {
         height: 50px;
         width: auto;
-        margin-left: 60px;
         margin-top: 5px;
         -webkit-user-select: none; /* Safari */
         -moz-user-select: none;    /* Firefox */
@@ -99,7 +103,6 @@ header {
         } 
         @include respond(sm) {
             height: 33px;  
-            margin-left: 40px;
         } 
     }
  
@@ -259,7 +262,7 @@ header {
         color: #3e3e3e;
 
         @media (min-width: 1223px) {
-            max-width: 611px;
+            max-width: 530px;
         }
 
         @include respond(md) {
