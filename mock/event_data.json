@@ -1,5 +1,14 @@
 [
     {
+        "image": "skazka.jpeg",
+        "title": "Jaungada pasaka",
+        "dateTime": "25. decembrī | 11:00 (2–3 g.) | 13:30 (4–6 g.) | 16:30 (7–9 g.)",
+        "age": "2–9 gadi",
+        "price": "35€ / pieaugušajam +5€",
+        "reserve": "Iepriekšējā pieteikšanās",
+        "description": "Jaungada eglītes bērniem kopā ar Friends Events animatoriem. Rotaļas, konkursi, pasaku tēli un dāvanas ikvienam bērnam."
+    },
+    {
         "image": "rarina-matematika.webp",
         "title": "Matemātika ar prieku",
         "dateTime": "Katru trešdienu | 18:30",
