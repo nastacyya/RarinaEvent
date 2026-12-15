@@ -142,30 +142,3 @@ export function updateContent(data) {
     
 }
 
-export function updateHeroVideo(lang) {
-    const video = document.getElementById("hero-video");
-    const source = document.getElementById("hero-video-source");
-
-    if (!video || !source) return;
-
-    const videos = {
-        lv: "/assets/videos/hero-lv.mp4",
-        ru: "/assets/videos/hero-ru.mp4",
-        en: "/assets/videos/hero-lv.mp4" // fallback
-    };
-
-    const newSrc = videos[lang] || videos.lv;
-
-    if (source.getAttribute("src") !== newSrc) {
-        const wasPlaying = !video.paused;
-
-        source.setAttribute("src", newSrc);
-        video.load();
-
-        if (wasPlaying) {
-            video.play().catch(error => {
-                console.log("Video autoplay blocked:", error);
-            });
-        }
-    }
-}
